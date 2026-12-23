@@ -1,0 +1,725 @@
+{
+ "produits": {
+  "redmi-note-15-pro": {
+   "nom": "Redmi Note 15 Pro",
+   "cat": "smartphones",
+   "marque": "Redmi",
+   "desc": "Photo 200 MP, batterie 6500 mAh, garantie 18 mois",
+   "opts": [
+    {
+     "n": "12/512 Go"
+    }
+   ],
+   "photo": "img/pro/redmi-note-15-pro.webp",
+   "stock": true,
+   "visible": true,
+   "rang": 0
+  },
+  "redmi-note-17": {
+   "nom": "Redmi Note 17 5G",
+   "cat": "smartphones",
+   "marque": "Redmi",
+   "desc": "Écran AMOLED, NFC, garantie 18 mois",
+   "opts": [
+    {
+     "n": "6/128 Go"
+    },
+    {
+     "n": "256 Go"
+    }
+   ],
+   "photo": "img/pro/redmi-note-17.webp",
+   "stock": true,
+   "visible": true,
+   "rang": 1
+  },
+  "galaxy-a17-bleu": {
+   "nom": "Samsung Galaxy A17 5G",
+   "cat": "smartphones",
+   "marque": "Samsung",
+   "desc": "Triple caméra, connexion 5G",
+   "opts": [
+    {
+     "n": "4/128 Go bleu"
+    },
+    {
+     "n": "6/128 Go gris"
+    },
+    {
+     "n": "6/128 Go noir"
+    }
+   ],
+   "photo": "img/pro/galaxy-a17-bleu.webp",
+   "stock": true,
+   "visible": true,
+   "rang": 2
+  },
+  "redmi-17": {
+   "nom": "Redmi 17",
+   "cat": "smartphones",
+   "marque": "Redmi",
+   "desc": "NFC, garantie 18 mois",
+   "opts": [
+    {
+     "n": "4/128 Go"
+    },
+    {
+     "n": "256 Go"
+    }
+   ],
+   "photo": "img/pro/redmi-17.webp",
+   "stock": true,
+   "visible": true,
+   "rang": 3
+  },
+  "redmi-15c": {
+   "nom": "Redmi 15C",
+   "cat": "smartphones",
+   "marque": "Redmi",
+   "desc": "Batterie 6000 mAh, charge 33 W, écran 120 Hz, garantie 18 mois",
+   "opts": [
+    {
+     "n": "128 Go"
+    }
+   ],
+   "photo": "img/pro/redmi-15c.webp",
+   "stock": true,
+   "visible": true,
+   "rang": 4
+  },
+  "redmi-a7-pro": {
+   "nom": "Redmi A7 Pro",
+   "cat": "smartphones",
+   "marque": "Redmi",
+   "desc": "Écran 6,9 pouces, 6000 mAh, NFC, garantie 18 mois",
+   "opts": [
+    {
+     "n": "4/128 Go"
+    }
+   ],
+   "photo": "img/pro/redmi-a7-pro.webp",
+   "stock": true,
+   "visible": true,
+   "rang": 5
+  },
+  "galaxy-a16": {
+   "nom": "Samsung Galaxy A16",
+   "cat": "smartphones",
+   "marque": "Samsung",
+   "desc": "Triple caméra",
+   "opts": [
+    {
+     "n": "8/256 Go"
+    }
+   ],
+   "photo": "img/pro/galaxy-a16.webp",
+   "stock": true,
+   "visible": true,
+   "rang": 6
+  },
+  "oppo-a6x": {
+   "nom": "OPPO A6x",
+   "cat": "smartphones",
+   "marque": "OPPO",
+   "desc": "Boîte scellée",
+   "opts": [
+    {
+     "n": "256 Go"
+    }
+   ],
+   "photo": "img/pro/oppo-a6x.webp",
+   "stock": true,
+   "visible": true,
+   "rang": 7
+  },
+  "infinix-smart-20": {
+   "nom": "Infinix Smart 20",
+   "cat": "smartphones",
+   "marque": "Infinix",
+   "desc": "RAM 4 Go + 4 Go étendue",
+   "opts": [
+    {
+     "n": "64 Go"
+    },
+    {
+     "n": "128 Go"
+    }
+   ],
+   "photo": "img/pro/infinix-smart-20.webp",
+   "stock": true,
+   "visible": true,
+   "rang": 8
+  },
+  "puloka-geux": {
+   "nom": "Coque Puloka Gelix",
+   "cat": "coques",
+   "marque": "Puloka",
+   "desc": "Finition unie, orange",
+   "opts": [
+    {
+     "n": "iPhone 17 Pro"
+    },
+    {
+     "n": "iPhone 17 Pro Max"
+    },
+    {
+     "n": "Autre modèle (à préciser)"
+    }
+   ],
+   "photo": "img/pro/puloka-geux.webp",
+   "stock": true,
+   "visible": true,
+   "rang": 9
+  },
+  "fanshi-17pm": {
+   "nom": "Coque cadre Fanshi",
+   "cat": "coques",
+   "marque": "Autres",
+   "desc": "Bumper ajouré avec anneau rotatif 360°",
+   "opts": [
+    {
+     "n": "iPhone 17 Pro Max"
+    },
+    {
+     "n": "iPhone 17 Pro"
+    },
+    {
+     "n": "iPhone 16 Pro Max"
+    },
+    {
+     "n": "Galaxy S26 Ultra"
+    },
+    {
+     "n": "Galaxy S25 Ultra"
+    },
+    {
+     "n": "Autre modèle (à préciser)"
+    }
+   ],
+   "photo": "img/pro/fanshi-17pm.webp",
+   "stock": true,
+   "visible": true,
+   "rang": 10
+  },
+  "bois": {
+   "nom": "Coque bois Luxury & Classic",
+   "cat": "coques",
+   "marque": "Autres",
+   "desc": "Dos en bois et anneau support",
+   "opts": [
+    {
+     "n": "iPhone 17 Pro Max"
+    },
+    {
+     "n": "iPhone 17 Pro"
+    },
+    {
+     "n": "iPhone 16 Pro Max"
+    },
+    {
+     "n": "Galaxy S26 Ultra"
+    },
+    {
+     "n": "Autre modèle (à préciser)"
+    }
+   ],
+   "photo": "img/pro/bois.webp",
+   "stock": true,
+   "visible": true,
+   "rang": 11
+  },
+  "puloka-solemn": {
+   "nom": "Coque Puloka Solemn",
+   "cat": "coques",
+   "marque": "Puloka",
+   "desc": "Protection intégrale, compatible MagSafe",
+   "opts": [
+    {
+     "n": "iPhone 18 Pro"
+    },
+    {
+     "n": "iPhone 17"
+    },
+    {
+     "n": "iPhone 16 Pro Max"
+    },
+    {
+     "n": "iPhone 16 Pro"
+    },
+    {
+     "n": "iPhone 16"
+    },
+    {
+     "n": "Autre modèle (à préciser)"
+    }
+   ],
+   "photo": "img/pro/puloka-solemn.webp",
+   "stock": true,
+   "visible": true,
+   "rang": 12
+  },
+  "clear-18pm": {
+   "nom": "Coque transparente MagSafe",
+   "cat": "coques",
+   "marque": "Autres",
+   "desc": "Clear Case, laisse voir la couleur du téléphone",
+   "opts": [
+    {
+     "n": "iPhone 18 Pro Max"
+    },
+    {
+     "n": "iPhone 17 Pro Max"
+    },
+    {
+     "n": "iPhone 17 Pro"
+    },
+    {
+     "n": "Autre modèle (à préciser)"
+    }
+   ],
+   "photo": "img/pro/clear-18pm.webp",
+   "stock": true,
+   "visible": true,
+   "rang": 13
+  },
+  "fashion-17pm": {
+   "nom": "Coque Fashion Case à anneau",
+   "cat": "coques",
+   "marque": "Autres",
+   "desc": "Aspect cuir, anneau support",
+   "opts": [
+    {
+     "n": "iPhone 17 Pro Max"
+    },
+    {
+     "n": "iPhone 17 Pro"
+    },
+    {
+     "n": "iPhone 17"
+    },
+    {
+     "n": "iPhone 16 Pro Max"
+    },
+    {
+     "n": "iPhone 16 Pro"
+    },
+    {
+     "n": "iPhone 15 Pro Max"
+    },
+    {
+     "n": "iPhone 14 Pro Max"
+    },
+    {
+     "n": "iPhone 13 Pro Max"
+    },
+    {
+     "n": "Autre modèle (à préciser)"
+    }
+   ],
+   "photo": "img/pro/fashion-17pm.webp",
+   "stock": true,
+   "visible": true,
+   "rang": 14
+  },
+  "revolve-18pm": {
+   "nom": "Coque Revolve Series",
+   "cat": "coques",
+   "marque": "Autres",
+   "desc": "Support magnétique intégré",
+   "opts": [
+    {
+     "n": "iPhone 18 Pro Max"
+    },
+    {
+     "n": "iPhone 16 Pro Max"
+    },
+    {
+     "n": "iPhone 14 Pro Max"
+    },
+    {
+     "n": "Autre modèle (à préciser)"
+    }
+   ],
+   "photo": "img/pro/revolve-18pm.webp",
+   "stock": true,
+   "visible": true,
+   "rang": 15
+  },
+  "kickstand": {
+   "nom": "Coque à béquille câble",
+   "cat": "coques",
+   "marque": "Autres",
+   "desc": "MagSafe et Camera Control",
+   "opts": [
+    {
+     "n": "iPhone 17 Pro Max"
+    },
+    {
+     "n": "iPhone 17"
+    },
+    {
+     "n": "Autre modèle (à préciser)"
+    }
+   ],
+   "photo": "img/pro/kickstand.webp",
+   "stock": true,
+   "visible": true,
+   "rang": 16
+  },
+  "woseus": {
+   "nom": "Coque Woseus translucide",
+   "cat": "coques",
+   "marque": "Woseus",
+   "desc": "Contour métallisé, MagSafe",
+   "opts": [
+    {
+     "n": "iPhone 17 Pro Max"
+    },
+    {
+     "n": "iPhone 17 Pro"
+    },
+    {
+     "n": "Autre modèle (à préciser)"
+    }
+   ],
+   "photo": "img/pro/woseus.webp",
+   "stock": true,
+   "visible": true,
+   "rang": 17
+  },
+  "soul": {
+   "nom": "Coque Soul Creation pailletée",
+   "cat": "coques",
+   "marque": "Autres",
+   "desc": "Revêtement résistant aux rayures",
+   "opts": [
+    {
+     "n": "iPhone 17 Pro Max"
+    },
+    {
+     "n": "Autre modèle (à préciser)"
+    }
+   ],
+   "photo": "img/pro/soul.webp",
+   "stock": true,
+   "visible": true,
+   "rang": 18
+  },
+  "card-clip": {
+   "nom": "Coque Puloka porte-cartes",
+   "cat": "coques",
+   "marque": "Puloka",
+   "desc": "Étui cartes détachable, aspect cuir",
+   "opts": [
+    {
+     "n": "iPhone 13"
+    },
+    {
+     "n": "Autre modèle (à préciser)"
+    }
+   ],
+   "photo": "img/pro/card-clip.webp",
+   "stock": true,
+   "visible": true,
+   "rang": 19
+  },
+  "liberalism": {
+   "nom": "Coque Puloka Liberalism",
+   "cat": "coques",
+   "marque": "Puloka",
+   "desc": "Béquille intégrée, dos transparent",
+   "opts": [
+    {
+     "n": "iPhone 16"
+    },
+    {
+     "n": "Autre modèle (à préciser)"
+    }
+   ],
+   "photo": "img/pro/liberalism.webp",
+   "stock": true,
+   "visible": true,
+   "rang": 20
+  },
+  "verre-iphone": {
+   "nom": "Verre trempé Puloka Royal pour iPhone",
+   "cat": "verres-trempes",
+   "marque": "Puloka",
+   "desc": "Dureté 9H, de l’iPhone 7 Plus au 17 Pro",
+   "opts": [
+    {
+     "n": "iPhone 17 Pro"
+    },
+    {
+     "n": "iPhone 17"
+    },
+    {
+     "n": "iPhone 16 Pro Max"
+    },
+    {
+     "n": "iPhone 16 Pro"
+    },
+    {
+     "n": "iPhone 16 Plus"
+    },
+    {
+     "n": "iPhone 16"
+    },
+    {
+     "n": "iPhone 13 Pro Max"
+    },
+    {
+     "n": "iPhone 12 Pro Max"
+    },
+    {
+     "n": "iPhone 12"
+    },
+    {
+     "n": "iPhone 11 Pro Max"
+    },
+    {
+     "n": "iPhone XR"
+    },
+    {
+     "n": "iPhone X"
+    },
+    {
+     "n": "iPhone 8"
+    },
+    {
+     "n": "iPhone 7 Plus"
+    },
+    {
+     "n": "Autre modèle (à préciser)"
+    }
+   ],
+   "photo": "img/pro/verre-iphone.webp",
+   "stock": true,
+   "visible": true,
+   "rang": 21
+  },
+  "verre-samsung": {
+   "nom": "Verre trempé Puloka Royal pour Samsung",
+   "cat": "verres-trempes",
+   "marque": "Puloka",
+   "desc": "Dureté 9H, gamme Galaxy S22 à S26",
+   "opts": [
+    {
+     "n": "Galaxy S26 Ultra"
+    },
+    {
+     "n": "Galaxy S26 Edge"
+    },
+    {
+     "n": "Galaxy S26"
+    },
+    {
+     "n": "Galaxy S24 Ultra"
+    },
+    {
+     "n": "Galaxy S24+"
+    },
+    {
+     "n": "Galaxy S24"
+    },
+    {
+     "n": "Galaxy S23+"
+    },
+    {
+     "n": "Galaxy S23 FE"
+    },
+    {
+     "n": "Galaxy S23"
+    },
+    {
+     "n": "Galaxy S22+"
+    },
+    {
+     "n": "Autre modèle (à préciser)"
+    }
+   ],
+   "photo": "img/pro/verre-samsung.webp",
+   "stock": true,
+   "visible": true,
+   "rang": 22
+  },
+  "amaya-b82": {
+   "nom": "Power bank Amaya B-82",
+   "cat": "power-banks",
+   "marque": "Amaya",
+   "desc": "10 000 mAh, 22,5 W, câble intégré, garantie 365 jours",
+   "opts": [],
+   "photo": "img/pro/amaya-b82.webp",
+   "stock": true,
+   "visible": true,
+   "rang": 23
+  },
+  "amaya-b32": {
+   "nom": "Power bank Amaya B-32",
+   "cat": "power-banks",
+   "marque": "Amaya",
+   "desc": "10 000 mAh, câbles intégrés, garantie 365 jours",
+   "opts": [],
+   "photo": "img/pro/amaya-b32.webp",
+   "stock": true,
+   "visible": true,
+   "rang": 24
+  },
+  "amaya-apw12": {
+   "nom": "Power bank Amaya APW-12",
+   "cat": "power-banks",
+   "marque": "Amaya",
+   "desc": "10 000 mAh, 22,5 W, affichage LED, garantie 365 jours",
+   "opts": [],
+   "photo": "img/pro/amaya-apw12.webp",
+   "stock": true,
+   "visible": true,
+   "rang": 25
+  },
+  "cable-oryx": {
+   "nom": "Câble Oryx NDC-131c",
+   "cat": "cables",
+   "marque": "Oryx",
+   "desc": "USB-A vers Type-C, 3,1 A",
+   "opts": [],
+   "photo": "img/pro/cable-oryx.webp",
+   "stock": true,
+   "visible": true,
+   "rang": 26
+  },
+  "cable-amaya": {
+   "nom": "Câble tressé Amaya 60 W",
+   "cat": "cables",
+   "marque": "Amaya",
+   "desc": "Nylon tressé, charge rapide, garantie 365 jours",
+   "opts": [],
+   "photo": "img/pro/cable-amaya.webp",
+   "stock": true,
+   "visible": true,
+   "rang": 27
+  },
+  "royal-rcw-12": {
+   "nom": "Support chargeur Royal RCW-12",
+   "cat": "supports-voiture",
+   "marque": "Royal",
+   "desc": "Charge sans fil 15 W, fixation voiture",
+   "opts": [],
+   "photo": "img/pro/royal-rcw-12.webp",
+   "stock": true,
+   "visible": true,
+   "rang": 28
+  },
+  "remax-rm-c03": {
+   "nom": "Support Remax RM-C03",
+   "cat": "supports-voiture",
+   "marque": "Remax",
+   "desc": "Ventouse tableau de bord, rotation 360°",
+   "opts": [],
+   "photo": "img/pro/remax-rm-c03.webp",
+   "stock": true,
+   "visible": true,
+   "rang": 29
+  },
+  "earldom-eh288": {
+   "nom": "Support Earldom EH288",
+   "cat": "supports-voiture",
+   "marque": "Earldom",
+   "desc": "Bras articulé, socle ventouse",
+   "opts": [],
+   "photo": "img/pro/earldom-eh288.webp",
+   "stock": true,
+   "visible": true,
+   "rang": 30
+  },
+  "bilfen": {
+   "nom": "Support Bilfen",
+   "cat": "supports-voiture",
+   "marque": "Bilfen",
+   "desc": "Bras orientable, rotation 360°",
+   "opts": [],
+   "photo": "img/pro/bilfen.webp",
+   "stock": true,
+   "visible": true,
+   "rang": 31
+  },
+  "remax-rm-c14": {
+   "nom": "Support magnétique Remax RM-C14",
+   "cat": "supports-voiture",
+   "marque": "Remax",
+   "desc": "Fixation grille d’aération",
+   "opts": [],
+   "photo": "img/pro/remax-rm-c14.webp",
+   "stock": true,
+   "visible": true,
+   "rang": 32
+  },
+  "rtc-70": {
+   "nom": "Support magnétique RTC-70",
+   "cat": "supports-voiture",
+   "marque": "Autres",
+   "desc": "Socle à vide d’air",
+   "opts": [],
+   "photo": "img/pro/rtc-70.webp",
+   "stock": true,
+   "visible": true,
+   "rang": 33
+  },
+  "oryx-gleam-4": {
+   "nom": "Montre connectée Oryx Gleam 4",
+   "cat": "montres",
+   "marque": "Oryx",
+   "desc": "Bracelet milanais, garantie 365 jours",
+   "opts": [],
+   "photo": "img/pro/oryx-gleam-4.webp",
+   "stock": true,
+   "visible": true,
+   "rang": 34
+  }
+ },
+ "categories": {
+  "smartphones": {
+   "nom": "Smartphones",
+   "rang": 0,
+   "vig": "img/pro/galaxy-a17-bleu.webp"
+  },
+  "coques": {
+   "nom": "Coques",
+   "rang": 1,
+   "vig": "img/pro/fashion-17pm.webp"
+  },
+  "verres-trempes": {
+   "nom": "Verres trempés",
+   "rang": 2,
+   "vig": "img/pro/verre-iphone.webp"
+  },
+  "power-banks": {
+   "nom": "Power banks",
+   "rang": 3,
+   "vig": "img/pro/amaya-b32.webp"
+  },
+  "cables": {
+   "nom": "Câbles",
+   "rang": 4,
+   "vig": "img/pro/cable-oryx.webp"
+  },
+  "supports-voiture": {
+   "nom": "Supports voiture",
+   "rang": 5,
+   "vig": "img/pro/bilfen.webp"
+  },
+  "montres": {
+   "nom": "Montres",
+   "rang": 6,
+   "vig": "img/pro/oryx-gleam-4.webp"
+  }
+ },
+ "reglages": {
+  "annonce": "Livraison à Casablanca, paiement à la réception",
+  "titre": "Téléphones et accessoires à Casablanca",
+  "soustitre": "Commandez sur WhatsApp, payez à la livraison.",
+  "whatsapp": "212605080454",
+  "tel": "06 71 30 08 82",
+  "ouvert": true,
+  "fermeMsg": ""
+ }
+}
