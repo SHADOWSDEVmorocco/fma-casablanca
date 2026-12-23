@@ -1,0 +1,82 @@
+name: Mettre le site en ligne
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ranger les fichiers
+        run: |
+         set -e
+         if [ -f site.js ]; then
+           mkdir -p admin css fonts img/pro img/scene js
+           rm -f index\ *.html
+           for n in amaya-b82 puloka-geux royal-rcw-12 verre-samsung; do mv "$n.webp" img/scene/; mv "$n ("*").webp" "img/pro/$n.webp"; done
+           mv admin.css admin.js base-*.js firebase-sdk.js admin/
+           mv style.css css/
+           mv *.woff2 fonts/
+           mv *.svg *.png mur-*.webp rayon-*.webp img/ 2>/dev/null || true
+           mv *.webp img/pro/
+           mv *.js catalogue.json js/
+           cat > admin/index.html <<'FIN'
+         <!DOCTYPE html>
+         <html lang="fr">
+         <head>
+         <meta charset="utf-8">
+         <title>Admin FMA</title>
+         <meta name="viewport" content="width=device-width,initial-scale=1">
+         <meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#241a63">
+         <link rel="icon" href="../img/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../img/icone-180.png">
+         <link rel="stylesheet" href="admin.css">
+         </head>
+         <body>
+         <svg hidden>
+         <symbol id="i-bord" viewBox="0 0 24 24"><path d="M4 13h4v7H4zM10 4h4v16h-4zM16 9h4v11h-4z"/></symbol>
+         <symbol id="i-commandes" viewBox="0 0 24 24"><path d="M7 8V7a5 5 0 0 1 10 0v1h3l1 13H3L4 8h3Zm2 0h6V7a3 3 0 0 0-6 0v1Z"/></symbol>
+         <symbol id="i-articles" viewBox="0 0 24 24"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></symbol>
+         <symbol id="i-reglages" viewBox="0 0 24 24"><path d="M3 6h9v2H3zM17 6h4v2h-4zM13 4h3v6h-3zM3 16h3v2H3zM11 16h10v2H11zM7 14h3v6H7z"/></symbol>
+         <symbol id="i-etat" viewBox="0 0 24 24"><path d="M3 11h4l3-7 4 14 3-7h4v2h-3l-4 9-4-13-2 4H3z"/></symbol>
+         </svg>
+         <div id="attente">Chargement…</div>
+         <form id="entree" hidden><img src="../img/logo-fma.svg" width="190" height="64" alt="FMA"><h1>Espace admin</h1>
+         <label>E-mail<input id="e-mail" type="email" autocomplete="username" required></label><label>Mot de passe<input id="e-mdp" type="password" autocomplete="current-password" required></label>
+         <p id="e-err" class="err" role="alert" hidden></p><button class="b">Se connecter</button><button type="button" class="lien" id="e-oubli">Mot de passe oublié</button></form>
+         <div id="appli" hidden>
+         <nav id="menu" aria-label="Admin"><img src="../img/logo-fma-blanc.svg" width="130" height="44" alt="FMA">
+         <a href="#bord"><svg aria-hidden="true"><use href="#i-bord"/></svg>Tableau de bord</a>
+         <a href="#commandes"><svg aria-hidden="true"><use href="#i-commandes"/></svg>Commandes<b id="nb-new" hidden></b></a>
+         <a href="#articles"><svg aria-hidden="true"><use href="#i-articles"/></svg>Articles</a>
+         <a href="#reglages"><svg aria-hidden="true"><use href="#i-reglages"/></svg>Réglages</a>
+         <a href="#etat"><svg aria-hidden="true"><use href="#i-etat"/></svg>État du site</a>
+         <div class="pied"><a href="../index.html">Voir le site</a><button class="lien" id="sortir">Se déconnecter</button></div></nav>
+         <main><p id="demo" hidden><b>Mode démonstration.</b> Les commandes et visites affichées sont des exemples. Vos changements restent dans ce navigateur. <button class="lien" id="d-raz">Remettre à zéro</button></p>
+         <section id="v-bord"></section><section id="v-commandes" hidden></section><section id="v-articles" hidden></section><section id="v-reglages" hidden></section><section id="v-etat" hidden></section></main></div>
+         <dialog id="fiche"></dialog>
+         <div id="dit" role="status" hidden></div>
+         <script src="../js/config.js"></script>
+         <script type="module" src="admin.js"></script>
+         </body></html>
+         FIN
+           git config user.name "github-actions[bot]"
+           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+           git add -A
+           git commit -m "Range les fichiers dans leurs dossiers"
+           git push
+         fi
+         mkdir ../page && cp -r * ../page/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ../page
+      - uses: actions/deploy-pages@v4
